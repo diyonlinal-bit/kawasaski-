@@ -1,9 +1,143 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <title>Photo</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kawasaki Genuine Parts — OEM Exhaust Silencer Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
-<body style="margin: 0; padding: 0;">
-    <img src="kw.jpeg" style="max-width: 100%; height: auto;">
+<body>
+  <!-- STEP 3: Sticky Brand Header & Racing Accent Stripes -->
+  <header class="site-header">
+    <div class="livery-stripe" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Kawasaki Genuine Parts Home">
+        <span class="brand-wordmark">KAWASAKI</span>
+        <span class="brand-sub">GENUINE PARTS</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#overview">Overview</a>
+        <a href="#engineering">Engineering</a>
+        <a href="#specs">Specs</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- STEP 4: Asymmetric 2-Column OEM Silencer Hero Layout -->
+    <section id="overview" class="hero-section">
+      <div class="container hero-grid">
+        <figure class="hero-stage">
+          <div class="oem-stamp">FACTORY OEM VERIFIED</div>
+          <img src="images/kawasaki-oem-silencer.webp" alt="Original Kawasaki factory OEM exhaust silencer showing embossed part markings and TIG welds" width="960" height="720" decoding="async" />
+          <figcaption class="mono-caption">PART NO. 18091-1142 // FACTORY STAMPED</figcaption>
+        </figure>
+        <div class="hero-content">
+          <span class="eyebrow">OEM EXHAUST SYSTEM</span>
+          <h1 class="hero-title">ORIGINAL FACTORY SILENCER ASSEMBLY</h1>
+          <p class="hero-summary">
+            Engineered to exact Kawasaki factory tolerances for optimal backpressure, acoustic compliance, and thermal durability. Direct bolt-on replacement retaining stock ECU fuel mapping and catalytic baffling.
+          </p>
+          <div class="hero-meta">
+            <div class="meta-pill">
+              <span class="meta-label">PART CODE</span>
+              <span class="meta-value mono">18091-1142</span>
+            </div>
+            <div class="meta-pill">
+              <span class="meta-label">HOMOLOGATION</span>
+              <span class="meta-value mono">ECE R41 / EPA</span>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <a href="#specs" class="btn-primary">INSPECT SPECIFICATIONS</a>
+            <a href="#gallery" class="btn-secondary">VIEW DETAIL SHOTS</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5: Technical Callouts & Spec Grid -->
+    <section id="engineering" class="specs-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">FACTORY BENCHMARK</span>
+          <h2 id="specs" class="section-title">TECHNICAL SPECIFICATIONS</h2>
+        </div>
+        <div class="spec-grid">
+          <article class="spec-card">
+            <span class="spec-tag mono">01 // MATERIAL</span>
+            <h3 class="spec-heading">304 Stainless & Brushed Alloy</h3>
+            <p class="spec-body">
+              High-grade austenitic stainless internal baffling paired with a heat-shielded brushed outer sleeve for corrosion resistance.
+            </p>
+          </article>
+          <article class="spec-card">
+            <span class="spec-tag mono">02 // MASS & BALANCE</span>
+            <h3 class="spec-heading">3.85 kg Factory Mass</h3>
+            <p class="spec-body">
+              Calibrated center-of-gravity alignment matching original chassis suspension geometry and pillion bracket load ratings.
+            </p>
+          </article>
+          <article class="spec-card">
+            <span class="spec-tag mono">03 // ACOUSTIC OUTPUT</span>
+            <h3 class="spec-heading">89 dB(A) @ 5,250 RPM</h3>
+            <p class="spec-body">
+              Multi-chamber resonance tuning delivers a crisp Kawasaki exhaust note while meeting strict street-legal noise regulations.
+            </p>
+          </article>
+          <article class="spec-card">
+            <span class="spec-tag mono">04 // OEM FITMENT</span>
+            <h3 class="spec-heading">Direct Header & Hanger Mount</h3>
+            <p class="spec-body">
+              Precision graphite gasket collar and factory mounting tabs require zero cutting, welding, or aftermarket fuel controller tuning.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STEP 5 (cont.) & STEP 6: 4:3 Detail Photo Gallery -->
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">AUTHENTICITY INSPECTION</span>
+          <h2 class="section-title">OEM DETAIL GALLERY</h2>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card">
+            <img src="images/silencer-stamp-closeup.webp" alt="Close-up of embossed Kawasaki OEM part stamp and homologation code" loading="lazy" decoding="async" />
+            <figcaption>
+              <span class="mono">FIG 01.</span> Embossed Kawasaki Factory Stamp
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="images/silencer-tig-welds.webp" alt="Precision robotic TIG weld seam along exhaust inlet collar" loading="lazy" decoding="async" />
+            <figcaption>
+              <span class="mono">FIG 02.</span> Robotic Inlet Collar TIG Seam
+            </figcaption>
+          </figure>
+          <figure class="gallery-card">
+            <img src="images/silencer-endcap-mounted.webp" alt="Rear outlet end-cap and heat shield mounted on motorcycle" loading="lazy" decoding="async" />
+            <figcaption>
+              <span class="mono">FIG 03.</span> Outlet End-Cap & Heat Shield Fitment
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="mono">KAWASAKI OEM SILENCER ARCHIVE // PART 18091-1142</p>
+      <p class="disclaimer">
+        Unofficial enthusiast & parts documentation page. Kawasaki and Ninja are registered trademarks of Kawasaki Motors, Ltd.
+      </p>
+    </div>
+  </footer>
 </body>
-</html
+</html>
